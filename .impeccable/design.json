@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-03T12:00:00.000Z",
+  "title": "Design System: Portfolio Ethan Huot",
+  "extensions": {
+    "colorMeta": {
+      "feu": { "role": "primary", "displayName": "Magenta SHOM", "canonical": "#b8177f", "tonalRamp": ["oklch(18% 0.10 350)", "oklch(28% 0.15 350)", "oklch(38% 0.18 350)", "oklch(50% 0.20 350)", "oklch(62% 0.19 350)", "oklch(74% 0.14 350)", "oklch(86% 0.08 350)", "oklch(95% 0.03 350)"] },
+      "feu-deep": { "role": "primary", "displayName": "Magenta foncé (survol)", "canonical": "color-mix(in srgb, var(--feu) 82%, var(--ink))" },
+      "feu-ink": { "role": "primary", "displayName": "Encre sur feu", "canonical": "#ffffff" },
+      "feu-soft": { "role": "primary", "displayName": "Halo de feu", "canonical": "color-mix(in srgb, var(--feu) 9%, transparent)" },
+      "sea-0": { "role": "neutral", "displayName": "Eau 0, la feuille", "canonical": "#f7fafc", "tonalRamp": ["oklch(15% 0.01 230)", "oklch(28% 0.012 230)", "oklch(42% 0.014 230)", "oklch(56% 0.014 230)", "oklch(70% 0.012 230)", "oklch(84% 0.01 230)", "oklch(93% 0.007 230)", "oklch(98% 0.004 230)"] },
+      "sea-10": { "role": "neutral", "displayName": "Eau 10, isobathe du large", "canonical": "#e6f0f6" },
+      "sea-5": { "role": "neutral", "displayName": "Eau 5, isobathe médiane", "canonical": "#d2e5ef" },
+      "sea-2": { "role": "neutral", "displayName": "Eau 2, isobathe côtière", "canonical": "#bcd8e8" },
+      "land": { "role": "neutral", "displayName": "Terre chamois", "canonical": "#efe2a4", "tonalRamp": ["oklch(18% 0.03 95)", "oklch(30% 0.05 95)", "oklch(44% 0.07 95)", "oklch(58% 0.09 95)", "oklch(70% 0.10 95)", "oklch(82% 0.09 95)", "oklch(90% 0.08 95)", "oklch(96% 0.04 95)"] },
+      "ink": { "role": "neutral", "displayName": "Encre bleu-noir", "canonical": "#0f1a24", "tonalRamp": ["oklch(15% 0.02 245)", "oklch(22% 0.02 245)", "oklch(32% 0.02 245)", "oklch(44% 0.02 245)", "oklch(58% 0.02 245)", "oklch(72% 0.015 245)", "oklch(86% 0.01 245)", "oklch(95% 0.005 245)"] },
+      "ink-2": { "role": "neutral", "displayName": "Encre 2", "canonical": "#3c4a56" },
+      "rule": { "role": "neutral", "displayName": "Filet", "canonical": "color-mix(in srgb, var(--ink) 18%, transparent)" },
+      "rule-strong": { "role": "neutral", "displayName": "Filet fort", "canonical": "color-mix(in srgb, var(--ink) 55%, transparent)" },
+      "taquet-sea-0": { "role": "neutral", "displayName": "Taquet, nuit de piste", "canonical": "#0a0a0e", "tonalRamp": ["oklch(12% 0.008 285)", "oklch(18% 0.012 285)", "oklch(24% 0.016 285)", "oklch(30% 0.02 285)", "oklch(46% 0.02 285)", "oklch(62% 0.018 285)", "oklch(80% 0.012 285)", "oklch(94% 0.006 285)"] },
+      "taquet-sea-10": { "role": "neutral", "displayName": "Taquet, fond d'attente", "canonical": "#121219" },
+      "taquet-ink": { "role": "neutral", "displayName": "Taquet, encre claire", "canonical": "#ebebf1" },
+      "taquet-ink-display": { "role": "neutral", "displayName": "Taquet, titres blancs", "canonical": "#ffffff" },
+      "taquet-ink-2": { "role": "neutral", "displayName": "Taquet, encre 2", "canonical": "#b6b7c4" },
+      "taquet-rule": { "role": "neutral", "displayName": "Taquet, filet", "canonical": "#292935" },
+      "taquet-rule-strong": { "role": "neutral", "displayName": "Taquet, filet fort", "canonical": "#5c5d6e" },
+      "taquet-feu": { "role": "primary", "displayName": "Rose néon Taquet", "canonical": "#ff3fa4", "tonalRamp": ["oklch(20% 0.08 355)", "oklch(32% 0.14 355)", "oklch(44% 0.19 355)", "oklch(56% 0.23 355)", "oklch(66% 0.24 355)", "oklch(76% 0.17 355)", "oklch(87% 0.09 355)", "oklch(95% 0.03 355)"] },
+      "taquet-feu-deep": { "role": "primary", "displayName": "Rose néon, survol", "canonical": "color-mix(in srgb, #ff3fa4 82%, #ebebf1)" },
+      "taquet-feu-ink": { "role": "primary", "displayName": "Taquet, texte sur rose", "canonical": "#0a0a0e" },
+      "taquet-feu-soft": { "role": "primary", "displayName": "Taquet, halo", "canonical": "color-mix(in srgb, #ff3fa4 14%, transparent)" },
+      "coquelicot-sea-0": { "role": "neutral", "displayName": "Coquelicot, papier crème", "canonical": "#f3ebe2", "tonalRamp": ["oklch(18% 0.02 70)", "oklch(30% 0.03 70)", "oklch(44% 0.035 70)", "oklch(58% 0.035 70)", "oklch(72% 0.03 70)", "oklch(84% 0.025 70)", "oklch(91% 0.02 70)", "oklch(95% 0.012 70)"] },
+      "coquelicot-sea-10": { "role": "neutral", "displayName": "Coquelicot, fond d'attente", "canonical": "#eee3d6" },
+      "coquelicot-ink": { "role": "neutral", "displayName": "Coquelicot, encre", "canonical": "#130105" },
+      "coquelicot-ink-display": { "role": "neutral", "displayName": "Coquelicot, titres carmin", "canonical": "#870c20" },
+      "coquelicot-ink-2": { "role": "neutral", "displayName": "Coquelicot, encre 2", "canonical": "#6e3237" },
+      "coquelicot-rule": { "role": "neutral", "displayName": "Coquelicot, filet", "canonical": "color-mix(in srgb, #870c20 20%, transparent)" },
+      "coquelicot-rule-strong": { "role": "neutral", "displayName": "Coquelicot, filet fort", "canonical": "color-mix(in srgb, #870c20 55%, transparent)" },
+      "coquelicot-feu": { "role": "primary", "displayName": "Carmin Coquelicot", "canonical": "#870c20", "tonalRamp": ["oklch(18% 0.07 18)", "oklch(26% 0.11 18)", "oklch(36% 0.14 18)", "oklch(48% 0.16 18)", "oklch(60% 0.15 18)", "oklch(72% 0.11 18)", "oklch(85% 0.06 18)", "oklch(95% 0.02 18)"] },
+      "coquelicot-feu-deep": { "role": "primary", "displayName": "Carmin, survol", "canonical": "color-mix(in srgb, #870c20 82%, #130105)" },
+      "coquelicot-feu-ink": { "role": "primary", "displayName": "Coquelicot, texte sur carmin", "canonical": "#f3ebe2" },
+      "coquelicot-feu-soft": { "role": "primary", "displayName": "Coquelicot, halo", "canonical": "color-mix(in srgb, #870c20 9%, transparent)" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Nom", "purpose": "Le nom « Ethan Huot » en capitales étendues dans le cartouche de l'accueil, et nulle part ailleurs." },
+      "name-title": { "displayName": "Nom de projet / titre de page", "purpose": "Titres des pages d'étude et de la 404, en casse de phrase." },
+      "name-title-s": { "displayName": "Nom de projet, réduit", "purpose": "Noms de projet dans les blocs d'étude de l'accueil." },
+      "h2": { "displayName": "Titre de section", "purpose": "Titres de section en casse de phrase." },
+      "title": { "displayName": "Titre intermédiaire", "purpose": "Références d'expérience, colonne collante des études, résumé « En bref »." },
+      "h3": { "displayName": "Sous-titre", "purpose": "Étapes, décisions, portes de contact, noms de projet des plaques du hero." },
+      "lead": { "displayName": "Chapeau", "purpose": "Accroche du hero et des sections, 40 em de large." },
+      "body": { "displayName": "Corps", "purpose": "Texte courant, mesure 64 ch, chiffres tabulaires." },
+      "small": { "displayName": "Petit", "purpose": "Notes, légendes, boutons." },
+      "ui": { "displayName": "Interface", "purpose": "Navigation compacte, nature des projets, pied de page." },
+      "label": { "displayName": "Étiquette", "purpose": "Lignes de méta sous un titre, termes de définitions, stack, dates ; capitales espacées." },
+      "figure": { "displayName": "Chiffre", "purpose": "Chiffres clés et numéros d'étapes et de décisions, condensés tabulaires." },
+      "mono": { "displayName": "Données", "purpose": "Coordonnées seulement (Courier Prime)." },
+      "chart-island": { "displayName": "Lettrage d'île", "purpose": "Noms d'îles sur la carte, capitales étendues très espacées." },
+      "chart-water": { "displayName": "Lettrage d'eau", "purpose": "Noms de pertuis, italique espacée en encre 2." },
+      "chart-sounding": { "displayName": "Sonde", "purpose": "Profondeurs condensées avec décimètres en indice, dès 60 rem, désencombrées." }
+    },
+    "shadows": [
+      { "name": "halo-papier", "value": "0 0 2px var(--sea-0), 0 0 2px var(--sea-0), 0 0 4px var(--sea-0), 0 0 6px var(--sea-0)", "purpose": "Ombre de texte à la couleur de l'eau derrière le lettrage et les feux de la carte, pour couper les traits." },
+      { "name": "grain-papier", "value": "fractal noise SVG 220px, mix-blend-mode: multiply, opacity: calc(var(--grain) * 0.3)", "purpose": "Grain de papier sur toute la page, actif seulement dans le monde coquelicot (--grain: 1)." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Courbe unique de toutes les transitions et animations." },
+      { "name": "state", "value": "200ms ease-out", "purpose": "Survols : couleur des liens, fond des boutons, bordure des plaques." },
+      { "name": "icon-nudge", "value": "250ms ease-out, 2 à 3px", "purpose": "Glissement de l'icône tracée dans sa direction au survol." },
+                  { "name": "chart-lettering", "value": "ink-in 600ms ease-out, délai 550ms", "purpose": "Le lettrage paraît après les plaques." },
+      { "name": "light-in", "value": "opacity 0 → 1, scale 0.55 → 1, 450ms ease-out, délai 620ms", "purpose": "Les feux grossissent en place." },
+      { "name": "feu-flash", "value": "2.4s linear, deux occultations à 7 % et 21 %, une itération", "purpose": "Caractère des feux à l'arrivée ; répété en boucle seulement au survol ou au focus d'un feu." },
+      { "name": "route-follow", "value": "stroke-dashoffset 120ms linear", "purpose": "La route suit le défilement." },
+      { "name": "route-stub", "value": "stroke-dashoffset 700ms ease-out, délai 100ms", "purpose": "Trait de la route vers chaque titre atteint." },
+      { "name": "route-dock", "value": "stroke-dashoffset 1.1s ease-out ; port light-in 550ms délai 150ms puis feu-flash une fois", "purpose": "Fin de route par l'eau jusqu'au feu de La Rochelle." },
+      { "name": "details-open", "value": "block-size 350ms ease-out (interpolate-size)", "purpose": "Ouverture des détails techniques des décisions." },
+      { "name": "duration-move", "value": "420ms ease-out", "purpose": "Transitions de vue : glissade de feuille (entrée 100 %, sortie 22 % avec brightness 0.92) selon nav-forward / nav-back ; élément partagé vignette → couverture avec flou 3px à mi-course ; barre et cadre isolés sans animation." },
+      { "name": "reduced-motion", "value": "durées 0.001ms, transitions de vue 0s", "purpose": "Route tracée, feu du port visible, aucun clignotement, navigation instantanée." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "30rem" },
+      { "name": "md", "value": "48rem" },
+      { "name": "nav-wide", "value": "56rem" },
+      { "name": "chart-full", "value": "60rem" },
+      { "name": "lg", "value": "64rem" },
+      { "name": "steps-4", "value": "72rem" },
+      { "name": "xl", "value": "80rem" },
+      { "name": "hero-short", "value": "max-height 46rem (min-width 60rem)" },
+      { "name": "hero-shorter", "value": "max-height 41rem (min-width 60rem)" },
+      { "name": "hero-rose", "value": "min-height 50rem (min-width 60rem)" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton feu",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale (M'écrire, Lire l'étude de cas) : aplat d'accent, angles vifs, icône tracée.",
+      "html": "<a class=\"ds-feu\" href=\"#\"><span>M'écrire</span><svg class=\"ds-icon\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8h9.5M9 4.5 12.5 8 9 11.5\"/></svg></a>",
+      "css": ".ds-feu { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2.75rem; padding: 0.7rem 1.15rem; border: 1px solid var(--feu, #b8177f); border-radius: var(--radius-control, 0); background: var(--feu, #b8177f); color: var(--feu-ink, #fff); font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 0.9375rem; line-height: 1.2; text-decoration: none; transition: background-color .2s cubic-bezier(0.16,1,0.3,1), border-color .2s cubic-bezier(0.16,1,0.3,1); } .ds-feu .ds-icon { width: 1em; height: 1em; transition: transform .25s cubic-bezier(0.16,1,0.3,1); } .ds-feu:hover, .ds-feu:focus-visible { background: #9a186f; border-color: #9a186f; } .ds-feu:hover .ds-icon, .ds-feu:focus-visible .ds-icon { transform: translateX(3px); } .ds-feu:focus-visible { outline: 2px solid #b8177f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Bouton à contour",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Action secondaire (Télécharger le CV) : contour et texte d'accent, halo au survol.",
+      "html": "<a class=\"ds-feu-outline\" href=\"#\"><span>Télécharger le CV</span><svg class=\"ds-icon\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3v9.5M4.5 9 8 12.5 11.5 9\"/></svg></a>",
+      "css": ".ds-feu-outline { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 2.75rem; padding: 0.7rem 1.15rem; border: 1px solid #b8177f; border-radius: 0; background: transparent; color: #b8177f; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 0.9375rem; line-height: 1.2; text-decoration: none; transition: background-color .2s cubic-bezier(0.16,1,0.3,1); } .ds-feu-outline .ds-icon { width: 1em; height: 1em; transition: transform .25s cubic-bezier(0.16,1,0.3,1); } .ds-feu-outline:hover, .ds-feu-outline:focus-visible { background: rgba(184,23,127,0.09); } .ds-feu-outline:hover .ds-icon, .ds-feu-outline:focus-visible .ds-icon { transform: translateY(2px); } .ds-feu-outline:focus-visible { outline: 2px solid #b8177f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Bouton feu, monde coquelicot",
+      "kind": "button",
+      "refersTo": "button-primary-coquelicot",
+      "description": "Même bouton dans le monde coquelicot : carmin, texte crème, pilule.",
+      "html": "<a class=\"ds-feu-coq\" href=\"#\"><span>M'écrire</span></a>",
+      "css": ".ds-feu-coq { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.7rem 1.15rem; border: 1px solid #870c20; border-radius: 999px; background: #870c20; color: #f3ebe2; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 0.9375rem; line-height: 1.2; text-decoration: none; transition: background-color .2s cubic-bezier(0.16,1,0.3,1); } .ds-feu-coq:hover, .ds-feu-coq:focus-visible { background: #720a1b; border-color: #720a1b; } .ds-feu-coq:focus-visible { outline: 2px solid #870c20; outline-offset: 3px; }"
+    },
+    {
+      "name": "Lien fléché",
+      "kind": "button",
+      "refersTo": "link-arrow",
+      "description": "Lien d'action discret : libellé souligné d'accent, icône de sortie ou de direction.",
+      "html": "<a class=\"ds-link-arrow\" href=\"#\"><span>Voir le site</span><svg class=\"ds-icon\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11 11 5M6 4.5h5.5V10\"/></svg></a>",
+      "css": ".ds-link-arrow { display: inline-flex; align-items: center; gap: 0.4rem; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 0.9375rem; line-height: 1.3; color: #0f1a24; text-decoration: none; transition: color .2s cubic-bezier(0.16,1,0.3,1); } .ds-link-arrow > span { text-decoration: underline; text-decoration-color: #b8177f; text-decoration-thickness: 1.5px; text-underline-offset: 0.25em; } .ds-link-arrow .ds-icon { width: 1em; height: 1em; transition: transform .25s cubic-bezier(0.16,1,0.3,1); } .ds-link-arrow:hover, .ds-link-arrow:focus-visible { color: #b8177f; } .ds-link-arrow:hover .ds-icon, .ds-link-arrow:focus-visible .ds-icon { transform: translate(2px,-2px); } .ds-link-arrow:focus-visible { outline: 2px solid #b8177f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Barre du haut",
+      "kind": "nav",
+      "refersTo": "topbar",
+      "description": "Barre collante sous le cadre : nom, liens en clair, page courante soulignée, bouton M'écrire.",
+      "html": "<header class=\"ds-topbar\"><a class=\"ds-topbar-brand\" href=\"#\">Ethan Huot</a><nav><a href=\"#\">Accueil</a><a href=\"#\" aria-current=\"page\">Au Taquet</a><a href=\"#\">Contact</a><a class=\"ds-topbar-cta\" href=\"#\">M'écrire</a></nav></header>",
+      "css": ".ds-topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.5rem; padding-inline: 20px; background: #f7fafc; border-bottom: 1px solid #0f1a24; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #0f1a24; } .ds-topbar-brand { font-weight: 700; font-size: 0.9375rem; text-decoration: none; color: #0f1a24; } .ds-topbar nav { display: flex; align-items: center; gap: 1.75rem; } .ds-topbar nav a:not(.ds-topbar-cta) { padding-block: 0.75rem; font-size: 0.9375rem; font-weight: 500; text-decoration: none; color: inherit; transition: color .2s cubic-bezier(0.16,1,0.3,1); } .ds-topbar nav a:not(.ds-topbar-cta):hover, .ds-topbar nav a:not(.ds-topbar-cta):focus-visible { color: #b8177f; } .ds-topbar nav a[aria-current=page] { text-decoration: underline; text-decoration-color: #b8177f; text-decoration-thickness: 2px; text-underline-offset: 0.4em; } .ds-topbar-cta { padding: 0.5rem 0.875rem; background: #b8177f; color: #fff; font-weight: 600; font-size: 0.875rem; text-decoration: none; } .ds-topbar-cta:hover { background: #9a186f; } .ds-topbar a:focus-visible { outline: 2px solid #b8177f; outline-offset: 3px; }"
+    },
+    {
+      "name": "Cartouche",
+      "kind": "card",
+      "refersTo": "cartouche",
+      "description": "Plaque majeure à double filet : bordure d'encre et filet fort intérieur à 4 px, sans ombre.",
+      "html": "<div class=\"ds-cartouche\"><h1 class=\"ds-display\">Ethan Huot</h1><p class=\"ds-role\">Développeur full-stack à La Rochelle</p><p class=\"ds-label\">Laravel · Next.js · PostgreSQL</p></div>",
+      "css": ".ds-cartouche { position: relative; max-width: 36rem; padding: clamp(1.25rem, 2vw, 1.75rem); background: #f7fafc; border: 1px solid #0f1a24; color: #0f1a24; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-cartouche::after { content: ''; position: absolute; inset: 4px; border: 1px solid rgba(15,26,36,0.55); pointer-events: none; } .ds-display { margin: 0; font-weight: 800; font-stretch: 112%; font-variation-settings: 'wdth' 112; text-transform: uppercase; letter-spacing: 0.025em; line-height: 0.92; font-size: clamp(1.75rem, 0.5rem + 4.2vw, 4.25rem); } .ds-role { margin: 0.625rem 0 0; font-size: 1.125rem; font-weight: 500; } .ds-label { margin: 0.875rem 0 0; font-weight: 600; font-stretch: 94%; text-transform: uppercase; letter-spacing: 0.085em; font-size: 0.75rem; color: #3c4a56; }"
+    },
+    {
+      "name": "Plaque d'étude",
+      "kind": "card",
+      "refersTo": "case-plate",
+      "description": "Plaque compacte du hero : filet simple, vignette 16:10, nom en casse de phrase, méta dessous ; bordure et nom au feu au survol.",
+      "html": "<article class=\"ds-plate\"><div class=\"ds-plate-thumb\"></div><div><p class=\"ds-plate-name\"><a href=\"#\">Café Coquelicot</a></p><p class=\"ds-plate-kind\">Boutique en ligne d'une fleuriste</p><p class=\"ds-plate-meta\">La Rochelle · 2026</p></div></article>",
+      "css": ".ds-plate { position: relative; display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: 1rem; align-items: center; max-width: 36rem; padding: 0.625rem; background: #f7fafc; border: 1px solid #0f1a24; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; color: #0f1a24; transition: border-color .2s cubic-bezier(0.16,1,0.3,1); } .ds-plate-thumb { aspect-ratio: 16/10; border: 1px solid rgba(15,26,36,0.55); background: #e6f0f6; } .ds-plate p { margin: 0; } .ds-plate-name { font-size: 1.25rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; } .ds-plate-name a { color: inherit; text-decoration: none; transition: color .2s cubic-bezier(0.16,1,0.3,1); } .ds-plate-name a::after { content: ''; position: absolute; inset: 0; } .ds-plate-kind { font-size: 0.875rem; line-height: 1.35; } .ds-plate-meta { margin-top: 0.2rem; font-weight: 600; font-stretch: 94%; text-transform: uppercase; letter-spacing: 0.085em; font-size: 0.75rem; color: #3c4a56; } .ds-plate:hover { border-color: #b8177f; } .ds-plate:hover .ds-plate-name a { color: #b8177f; } .ds-plate:has(a:focus-visible) { outline: 2px solid #b8177f; outline-offset: 3px; } .ds-plate a:focus-visible { outline: none; }"
+    },
+    {
+      "name": "Feu de carte",
+      "kind": "custom",
+      "description": "Feu d'un projet sur la carte : marque SVG (éclat, anneau, lampe), nom en accent, ligne de destination, halo de papier.",
+      "html": "<a class=\"ds-light\" href=\"#\"><svg viewBox=\"-10 -10 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"M0 0 C -1.5 -3.5, -4 -7, -7.5 -9.5 C -4.5 -5.5, -2.5 -2.5, 0 0 Z\" fill=\"#b8177f\" opacity=\"0.9\"/><circle r=\"3.4\" fill=\"#f7fafc\" stroke=\"#0f1a24\" stroke-width=\"1\"/><circle class=\"ds-lamp\" r=\"1.8\" fill=\"#b8177f\"/></svg><span class=\"ds-light-text\"><span class=\"ds-light-name\">Au Taquet</span><span class=\"ds-light-sub\">Aytré · voir le site</span></span></a>",
+      "css": "@keyframes ds-feu-flash { 0%,100% { opacity: 1; } 7% { opacity: .15; } 14% { opacity: 1; } 21% { opacity: .15; } 28% { opacity: 1; } } .ds-light { display: inline-flex; align-items: center; gap: 0.45rem; padding: 4px; color: #0f1a24; text-decoration: none; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-light svg { overflow: visible; } .ds-light-text { display: grid; gap: 0.15rem; line-height: 1.1; text-shadow: 0 0 2px #f7fafc, 0 0 2px #f7fafc, 0 0 4px #f7fafc, 0 0 6px #f7fafc; } .ds-light-name { font-size: 0.875rem; font-weight: 700; color: #b8177f; } .ds-light-sub { font-size: 0.75rem; font-weight: 500; } .ds-light:hover .ds-light-name, .ds-light:focus-visible .ds-light-name { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.2em; } .ds-light:hover .ds-lamp, .ds-light:focus-visible .ds-lamp { animation: ds-feu-flash 2.4s linear 1; } .ds-light:focus-visible { outline: 2px solid #b8177f; outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-light .ds-lamp { animation: none !important; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La carte marine imprimée",
+    "overview": "Le site est une feuille de carte marine SHOM du Pertuis d'Antioche, tirée à la table à cartes en plein jour : eau blanc froid, trois tintes d'isobathes, terre chamois, trait d'encre bleu-noir, et un seul rouge de surimpression, le magenta, qui porte la route, les feux et tout ce qui se clique. La feuille est tenue dans un cadre gradué fixe, sous une barre collante ; le contenu se pose dessus en plaques de papier à filets, comme les cartouches d'une carte imprimée. Le registre est sobre, dense en information, sans ombre ni dégradé : la qualité tient au repérage, aux filets et à la typographie.\n\nUne seule famille, Archivo variable, change de chasse selon le rôle : étendue en capitales pour le nom, normale en casse de phrase pour les titres, condensée et tabulaire pour les chiffres. Le monospace ne sert qu'aux données de navigation (coordonnées). La métaphore vit dans les visuels (carte, cadre, route, feux) et jamais dans les libellés, qui restent en clair.\n\nLe système a trois mondes qui partagent la même grammaire et ne changent que de jetons : `chart` (la carte, par défaut), `taquet` (sombre, rose néon) et `coquelicot` (papier crème, carmin, contrôles en pilule, grain). Une étude de cas emporte son monde sur sa page et dans son bloc sur l'accueil.",
+    "keyCharacteristics": [
+      "Fond toujours « eau », jamais un aplat décoratif ; le chamois n'existe que sous forme de terre dessinée.",
+      "Un seul accent par monde, réservé à l'action, à la route, aux feux, aux soulignés et au focus.",
+      "Plaques papier à filets, angles vifs, aucune ombre portée.",
+      "Capitales étendues pour le nom et les petites étiquettes ; tout titre en casse de phrase.",
+      "Carte en séparations SVG, lettrage en HTML positionné en unités de conteneur.",
+      "Motion de cartographe : impression par séparations, feux à éclats, route au crayon ; tout a sa variante immobile."
+    ],
+    "rules": [
+      { "name": "La règle de l'eau et de la terre", "body": "Le fond est toujours l'eau du monde courant. Le chamois (land) ne remplit que la terre dessinée de la carte : jamais un bouton, une plaque, une bande ou un fond de section.", "section": "colors" },
+      { "name": "La règle du feu", "body": "L'accent est la seule couleur d'action et de navigation : boutons, liens soulignés, route et ses repères, feux de la carte, focus, sélection. Il apparaît aussi là où une vraie carte l'imprime (branche nord de la rose des vents). Au repos, il ne décore jamais un titre, un fond ou un filet de plaque ; au survol, le filet d'une plaque ou d'une capture cliquable et son nom passent au feu.", "section": "colors" },
+      { "name": "La règle du monde par jetons", "body": "Un monde se déclare par `data-world` sur un conteneur et ne remplace que des jetons (eau, terre, encre, filets, feu, arrondi, grain). La page entière adopte le monde de son `.world` via `:root:has(...)`, sans script ; un bloc d'étude de cas sur l'accueil porte son propre `data-world` et s'affiche dans le monde de son projet au milieu de la carte.", "section": "colors" },
+      { "name": "La règle des capitales étendues", "body": "Les capitales étendues sont réservées au nom « Ethan Huot » (display), aux petites étiquettes (label) et au lettrage géographique de la carte. Les noms de projets, titres de pages et titres de section sont en casse de phrase.", "section": "typography" },
+      { "name": "La règle des méta dessous", "body": "Une ligne d'étiquette suit toujours le titre qu'elle qualifie, jamais au-dessus : pas de surtitre, pas de kicker. (En-tête d'étude, 404, blocs d'étude, plaques du hero.) Les termes de listes de définitions (Pour, Mon rôle, Technologies, groupes de compétences, dates) restent des en-têtes de champ au-dessus de leur valeur : la règle vise le surtitre d'un titre, pas l'intitulé d'un champ.", "section": "typography" },
+      { "name": "La règle de la mono-donnée", "body": "Courier Prime ne compose que des données de navigation (coordonnées). Les libellés, légendes, sondes et chiffres sont en Archivo.", "section": "typography" },
+      { "name": "La règle de la typographie française", "body": "Le texte rédactionnel passe par le filtre de rendu (`fr()`) : espaces insécables fines avant « ; ! ? », insécables avant « : » et dans les guillemets, avant le point médian, entre un nombre et son unité, et dans les milliers.", "section": "typography" },
+      { "name": "La règle du papier plat", "body": "Une plaque se distingue par son filet, jamais par une ombre. Si quelque chose doit passer devant, c'est l'ordre d'empilement qui le dit.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do poser tout contenu sur l'eau du monde courant (sea-0) et ne remplir de chamois (land) que la terre de la carte.",
+      "Do réserver l'accent (feu) aux actions, liens soulignés, route, feux, focus et sélection ; texte feu-ink dessus, noir dans le monde taquet.",
+      "Do composer les titres en casse de phrase (name-title, h2, h3) et garder les capitales étendues pour le nom, les étiquettes et le lettrage de carte.",
+      "Do placer la ligne d'étiquette sous le titre qu'elle qualifie.",
+      "Do distinguer une plaque majeure par un double filet (encre 1 px + filet intérieur à 4 px) et une plaque compacte par un filet simple, sans ombre.",
+      "Do utiliser les trois icônes tracées (droite, sortie, bas) pour donner le sens d'un lien, avec un léger glissement au survol.",
+      "Do déclarer un nouveau monde de projet uniquement par des jetons sous `data-world`.",
+      "Do donner à toute animation une version immobile sous `prefers-reduced-motion` et un état final visible sans JavaScript.",
+      "Do faire passer le texte rédactionnel par la typographie française au rendu."
+    ],
+    "donts": [
+      "Don't utiliser le chamois en aplat de bouton, de section ou de plaque.",
+      "Don't mettre une lampe, une pastille ou un glyphe dans un bouton.",
+      "Don't composer un nom de projet ou un titre de section en capitales.",
+      "Don't utiliser Courier Prime pour un libellé, une légende ou un chiffre clé : elle est réservée aux coordonnées.",
+      "Don't ajouter d'ombre portée, de dégradé ou de flou de fond à une plaque.",
+      "Don't costumer les libellés en vocabulaire marin : la métaphore reste dans la carte, le cadre, la route et les feux.",
+      "Don't mettre un surtitre au-dessus d'un titre.",
+      "Don't rejouer l'impression de la carte à chaque navigation, ni animer les sections par une révélation générique au défilement."
+    ]
+  }
+}

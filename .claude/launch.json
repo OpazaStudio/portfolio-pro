@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "-p",
+        "3300"
+      ],
+      "port": 3300
+    },
+    {
+      "name": "capture-coquelicot",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "DATABASE_URL=",
+        "PGLITE_DATA_DIR=/Users/ethanhuot/Desktop/cafe-coquelicot/.data/pglite",
+        "npm",
+        "--prefix",
+        "/Users/ethanhuot/Desktop/cafe-coquelicot",
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "capture-taquet",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "--dir",
+        "/Users/ethanhuot/Documents/GitHub/Opaza-studio/taquet-payload",
+        "dev"
+      ],
+      "port": 3100
+    }
+  ]
+}
