@@ -15,7 +15,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     lonLat: [-1.113, 46.135],
     year: "2026",
     status: "En ligne",
-    liveUrl: "https://taquet-payload-eight.vercel.app/",
+    liveUrl: "https://www.musicdanceroller.com/",
     client: "Au Taquet, patinoire roller couverte d'Aytré",
     role: "Conception, développement et mise en ligne, sous la marque Opaza Studio",
     stack: ["Next.js 16", "Payload CMS 3", "PostgreSQL", "Vercel et Vercel Blob", "Tailwind CSS v4", "TypeScript"],
@@ -35,7 +35,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: "11", label: "redirections d'anciennes adresses" },
     ],
     context: [
-      "L'ancien site, musicdanceroller.com, affiche «\u00a0© 2014\u00a0» en pied de page. Il compte onze pages, dont une au titre mal affiché\u202f; rien n'y règle l'affichage sur téléphone, et aucune donnée structurée ne décrit la patinoire aux moteurs de recherche (horaires, adresse). Son adresse web porte le nom Music Dance Roller, alors que l'enseigne est Au Taquet.",
+      "L'ancien site, à la même adresse musicdanceroller.com, affichait «\u00a0© 2014\u00a0» en pied de page. Il comptait onze pages, dont une au titre mal affiché\u202f; rien n'y réglait l'affichage sur téléphone, et aucune donnée structurée ne décrivait la patinoire aux moteurs de recherche (horaires, adresse). Son adresse web porte le nom Music Dance Roller, alors que l'enseigne est Au Taquet.",
       "Le cahier des charges\u00a0: des textes et des images que le gérant modifie lui-même, avec un aperçu visuel et sans développeur\u202f; un hébergement gratuit sur Vercel\u202f; un site rapide et bien référencé.",
     ],
     decisions: [
@@ -89,7 +89,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         body: "Les titres de page reprennent les termes visés\u00a0: «\u00a0Music Dance Roller\u00a0», «\u00a0patinoire roller\u00a0», «\u00a0La Rochelle\u00a0». Des informations lisibles par les moteurs de recherche décrivent la patinoire (adresse, horaires, téléphone). Les anciennes adresses du site redirigent vers les nouvelles pages.",
         details: [
           "Un bloc JSON-LD par page, dans le layout\u00a0: une entité de types SportsActivityLocation et LocalBusiness avec adresse, géolocalisation, téléphone, openingHours et sameAs (Facebook, Instagram). NewsArticle et BreadcrumbList n'existent que sur le détail d'une actualité (aucun article en ligne).",
-          "redirects.ts\u00a0: 11 entrées, permanent: true, donc code 308\u202f; vérifié par curl -I sur l'adresse en ligne (11 réponses 308). Elles s'appliqueront au domaine d'origine dès sa bascule.",
+          "redirects.ts\u00a0: 11 entrées, permanent: true, donc code 308\u202f; vérifié par curl -I sur musicdanceroller.com (11 réponses 308).",
         ],
       },
       {
@@ -111,7 +111,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     outcomes: [
       "Le gérant peut changer un tarif ou un cours sans passer par un développeur.",
       "Un site qui s'affiche aussi sur téléphone, avec des images dans un format léger.",
-      "Les anciennes adresses sont redirigées vers les nouvelles pages, prêtes pour la bascule du domaine d'origine.",
+      "Le nouveau site a repris le domaine d'origine, et ses anciennes adresses mènent aux nouvelles pages.",
     ],
     learned:
       "Pour un gérant sans profil technique, des champs nommés en français et un aperçu en direct valent mieux que la liberté de composer ses pages. Côté base de données, la mise à jour directe du schéma bloquait la construction du site sur une question interactive\u00a0: les changements de structure sont désormais préparés en local, en migrations versionnées.",
@@ -170,7 +170,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     town: "La Rochelle",
     lonLat: [-1.151, 46.16],
     year: "2026",
-    status: "",
+    status: "En ligne",
+    liveUrl: "https://www.cafe-coquelicot.fr/",
     client: "Café Coquelicot, fleuriste\u00a0: atelier-boutique de fleurs fraîches et séchées",
     role: "Conception, développement, tests, intégration du paiement et de la livraison",
     stack: ["Next.js 16", "Supabase, PostgreSQL et Drizzle", "Stripe Checkout", "Mondial Relay", "Vitest et Playwright", "TypeScript"],
