@@ -62,7 +62,7 @@ export const PROFILE: Profile = {
   ],
   languages: [
     { name: "Français", level: "langue maternelle" },
-    { name: "Anglais", level: "bonnes connaissances" },
+    { name: "Anglais", level: "niveau professionnel" },
   ],
   skills: [
     { group: "Back-end", items: ["Laravel", "Filament", "WordPress", "Payload CMS", "PostgreSQL", "Drizzle", "Stripe"] },
