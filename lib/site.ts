@@ -2,8 +2,8 @@ export const SITE = {
   name: "Ethan Huot",
   title: "Ethan Huot\u00a0· Développeur full-stack à La Rochelle",
   description:
-    "Développeur full-stack à La Rochelle, trois ans sur des plateformes web pour des fédérations sportives internationales. Deux études de cas détaillées. Ouvert à un CDI, disponible en freelance.",
-  ogLine: "Trois ans sur des plateformes web pour des fédérations sportives internationales, et deux études de cas détaillées.",
+    "Développeur full-stack à La Rochelle, trois ans sur des plateformes web pour des fédérations sportives internationales. Trois études de cas détaillées. Ouvert à un CDI, disponible en freelance.",
+  ogLine: "Trois ans sur des plateformes web pour des fédérations sportives internationales, et trois études de cas détaillées.",
   url: "https://www.opaza.fr",
   email: "contact@opaza.fr",
   cvHref: "/cv-ethan-huot.pdf",

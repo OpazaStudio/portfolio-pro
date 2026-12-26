@@ -1,0 +1,4 @@
+{
+  "prompt": "Origine : capture d'écran réelle, non générée. Opaza Crawler en local sur le site de démonstration books.toscrape.com, graphe du site, page la plus liée survolée, Playwright Chromium, viewport 1440×900, deviceScaleFactor 2, prefers-reduced-motion: reduce, prise le 2026-12-26 pour le portfolio d’Ethan Huot ; convertie en WebP (cwebp -q 82, redimensionnée à 1920 px de large).",
+  "createdAt": "2026-12-26T08:59:18.000Z"
+}

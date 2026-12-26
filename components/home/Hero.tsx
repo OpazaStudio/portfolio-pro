@@ -10,8 +10,9 @@ import { fr } from "@/lib/typo";
 const CHART_LABEL = "Carte des environs de La Rochelle, avec les deux sites présentés, à Aytré et à La Rochelle";
 
 function lightsFor(): ChartLight[] {
-  const westmost = [...CASE_STUDIES].sort((a, b) => a.lonLat[0] - b.lonLat[0])[0]?.slug;
-  return CASE_STUDIES.map((cs) => {
+  const located = CASE_STUDIES.flatMap((cs) => (cs.lonLat && cs.town ? [{ ...cs, lonLat: cs.lonLat, town: cs.town }] : []));
+  const westmost = [...located].sort((a, b) => a.lonLat[0] - b.lonLat[0])[0]?.slug;
+  return located.map((cs) => {
     const kind = cs.kind.charAt(0).toLowerCase() + cs.kind.slice(1);
     return {
       name: cs.name,

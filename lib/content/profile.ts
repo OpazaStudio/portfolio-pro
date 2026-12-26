@@ -9,7 +9,7 @@ export const PROFILE: Profile = {
     "Trois ans chez 3Codes sur des plateformes web pour des fédérations sportives internationales. En freelance, deux sites présentés ci-dessous\u00a0: celui d'une patinoire roller et la boutique en ligne d'une fleuriste.",
   stackLine: "Laravel\u00a0· Next.js\u00a0· React Native / Expo\u00a0· PostgreSQL",
   intro: [
-    "Je vis à La Rochelle. Sur mon temps libre, je travaille en freelance sous le nom d'Opaza Studio\u00a0: c'est là que sont nées les deux études de cas de ce site.",
+    "Je vis à La Rochelle. Sur mon temps libre, je travaille en freelance sous le nom d'Opaza Studio\u00a0: c'est là que sont nées les trois études de cas de ce site.",
     "Je prends peu de missions à la fois\u00a0: vous n'avez qu'une seule personne à qui parler, et le code reste lisible pour l'équipe qui le reprendra.",
   ],
   experienceTitle: "Trois ans sur des plateformes à fort trafic",
@@ -33,11 +33,12 @@ export const PROFILE: Profile = {
       where: "La Rochelle",
       when: "freelance, sur mon temps libre",
       role: "Développeur indépendant",
-      body: "Le site d'une patinoire roller, la boutique en ligne d'une fleuriste, et une plateforme pour un jeu de cartes à collectionner, en cours de développement.",
+      body: "Le site d'une patinoire roller, la boutique en ligne d'une fleuriste, un outil d'audit SEO et une plateforme pour un jeu de cartes à collectionner, ces deux derniers en cours de développement.",
       refs: [
         { name: "Ignite", note: "Plateforme TCG, en développement" },
         { name: "Café Coquelicot", note: "Boutique en ligne d'une fleuriste" },
         { name: "Au Taquet", note: "Patinoire roller, Aytré" },
+        { name: "Opaza Crawler", note: "Outil d'audit SEO, projet personnel" },
       ],
     },
   ],

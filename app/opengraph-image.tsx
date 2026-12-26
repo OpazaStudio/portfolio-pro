@@ -27,7 +27,7 @@ export default async function OpenGraphImage() {
     ...(bold ? [{ name: "Archivo", data: bold, weight: 800 as const, style: "normal" as const }] : []),
     ...(medium ? [{ name: "Archivo", data: medium, weight: 500 as const, style: "normal" as const }] : []),
   ];
-  const lights = CASE_STUDIES.map((cs) => projectLonLat(cs.lonLat[0], cs.lonLat[1]));
+  const lights = CASE_STUDIES.flatMap((cs) => (cs.lonLat ? [projectLonLat(cs.lonLat[0], cs.lonLat[1])] : []));
 
   return new ImageResponse(
     (

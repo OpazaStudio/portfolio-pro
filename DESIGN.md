@@ -1,6 +1,6 @@
 ---
 name: Portfolio Ethan Huot
-description: Une carte marine du Pertuis d'Antioche imprimée avec soin ; la carte porte l'identité, les deux études de cas portent la preuve, chacune dans son monde.
+description: Une carte marine du Pertuis d'Antioche imprimée avec soin ; la carte porte l'identité, les études de cas portent la preuve, chacune dans son monde.
 colors:
   sea-0: "#f7fafc"
   sea-10: "#e6f0f6"
@@ -222,7 +222,7 @@ Le site est une feuille de carte marine SHOM du Pertuis d'Antioche, tirée à la
 
 Une seule famille, Archivo variable, change de chasse selon le rôle : étendue en capitales pour le nom, normale en casse de phrase pour les titres, condensée et tabulaire pour les chiffres. Le monospace ne sert qu'aux données de navigation (coordonnées). La métaphore vit dans les visuels (carte, cadre, route, feux) et jamais dans les libellés, qui restent en clair.
 
-Le système a trois mondes qui partagent la même grammaire et ne changent que de jetons : `chart` (la carte, par défaut), `taquet` (sombre, rose néon) et `coquelicot` (papier crème, carmin, contrôles en pilule, grain). Une étude de cas emporte son monde sur sa page et dans son bloc sur l'accueil.
+Le système a quatre mondes qui partagent la même grammaire et ne changent que de jetons : `chart` (la carte, par défaut), `taquet` (sombre, rose néon), `coquelicot` (papier crème, carmin, contrôles en pilule, grain) et `opaza` (blanc cassé, vert, contrôles à 8 px). Une étude de cas emporte son monde sur sa page et dans son bloc sur l'accueil.
 
 **Key Characteristics:**
 - Fond toujours « eau », jamais un aplat décoratif ; le chamois n'existe que sous forme de terre dessinée.
@@ -255,6 +255,9 @@ Nuit de patinoire : feuille quasi noire (taquet-sea-0), encre gris clair, titres
 ### Monde coquelicot
 Papier crème (coquelicot-sea-0), encre presque noire pour le texte, titres en carmin (coquelicot-ink-display), filets carmin transparents. L'accent est le même carmin (coquelicot-feu) avec un texte crème ; les contrôles passent en pilule et un grain papier se pose sur toute la page.
 
+### Monde opaza
+Blanc cassé verdi (#f6f8f6), encre vert-noir (#1b2620), titres vert profond (#235b41), filets verts transparents. L'accent est le vert de l'outil (#2e6a4e) avec un texte blanc ; les contrôles s'arrondissent à 8 px, comme dans l'interface d'Opaza Crawler.
+
 ### Named Rules
 **La règle de l'eau et de la terre.** Le fond est toujours l'eau du monde courant. Le chamois (land) ne remplit que la terre dessinée de la carte : jamais un bouton, une plaque, une bande ou un fond de section.
 
@@ -273,7 +276,7 @@ Papier crème (coquelicot-sea-0), encre presque noire pour le texte, titres en c
 ### Hierarchy
 - **Display** (800, chasse 112 %, capitales, interlettrage 0,025 em, interligne 0,92) : le nom « Ethan Huot » dans le cartouche de l'accueil, et nulle part ailleurs.
 - **Nom de projet / titre de page** (name-title : 800, chasse 108 %, -0,02 em, interligne 0,98, casse de phrase) : titre des pages d'étude de cas et de la 404 ; dans les blocs d'étude de l'accueil, en taille réduite (name-title-s).
-- **Titre de section** (h2 : 700, -0,018 em, interligne 1,06, casse de phrase) : « Deux études de cas », « Expérience », « Méthode », « Qui je suis », « Contact », sections des études.
+- **Titre de section** (h2 : 700, -0,018 em, interligne 1,06, casse de phrase) : « Trois études de cas », « Expérience », « Méthode », « Qui je suis », « Contact », sections des études.
 - **Titre intermédiaire** (title : 650) : références d'expérience, titres de colonne collante des études, résumé « En bref ».
 - **Sous-titre** (h3 : 650, -0,01 em, interligne 1,2) : étapes, décisions, portes de contact, sous-parties ; aussi les noms de projet dans les plaques du hero.
 - **Chapeau** (lead : interligne 1,5, 40 em de large) : accroche du hero et des sections.
@@ -298,7 +301,7 @@ Lettrage de carte, propre au monde et à lui seul : îles en capitales étendues
 
 La page est une feuille dans un cadre fixe : un cadre de 14 px (28 px dès 64 rem) entoure le viewport, la barre du haut colle juste sous le rail supérieur, et le contenu court dans un conteneur de 1280 px avec une gouttière de 20 px, 28 px dès 30 rem, 56 px dès 64 rem. Les sections respirent d'un rythme unique (`section`, de 4 à 7 rem), avec un en-tête de section limité à 46 rem.
 
-Le hero de l'accueil occupe exactement la hauteur visible moins le cadre et la barre dès 60 rem : la carte passe en plein cadre derrière, le cartouche en haut à gauche (au plus 40 rem ou 58 %), la rose des vents dans le vide de la carte quand la hauteur dépasse 50 rem, et les deux plaques d'étude en bas sur deux colonnes. Sur les écrans bas (moins de 46 rem puis 41 rem de haut), le hero se resserre puis masque la ligne de stack pour tout tenir au-dessus du cadre. Sous 60 rem, la carte devient une bande cadrée entre deux filets d'encre sous le cartouche, avec son propre cadrage (band).
+Le hero de l'accueil occupe exactement la hauteur visible moins le cadre et la barre dès 60 rem : la carte passe en plein cadre derrière, le cartouche en haut à gauche (au plus 40 rem ou 58 %), la rose des vents dans le vide de la carte quand la hauteur dépasse 50 rem, et les trois plaques d'étude en bas sur trois colonnes. Sur les écrans bas (moins de 46 rem puis 41 rem de haut), le hero se resserre puis masque la ligne de stack pour tout tenir au-dessus du cadre. Sous 60 rem, la carte devient une bande cadrée entre deux filets d'encre sous le cartouche, avec son propre cadrage (band).
 
 Les compositions internes sont des grilles asymétriques : 5/7 pour les blocs d'étude et l'expérience, 7/5 pour le contact et « En bref », 3/9 avec colonne de titre collante pour les sections d'une étude, 15 rem + texte pour « Qui je suis ». Les listes sont des tables filetées (filet d'encre en tête, filets légers entre les lignes). La route au crayon court dans une marge de 20 px (48 px dès 64 rem).
 
@@ -317,7 +320,7 @@ Le système est plat : aucune ombre portée nulle part. La profondeur vient de l
 
 ## Shapes
 
-Angles vifs partout (control : 0) : boutons, plaques, captures, cadre. Le monde coquelicot seul arrondit ses contrôles en pilule (control-coquelicot) ; ses plaques restent à angles vifs. Les seules formes rondes sont celles de la carte : point des villes, feux (anneau et lampe), rose des vents. Les repères de route sont des losanges de 12 px.
+Angles vifs partout (control : 0) : boutons, plaques, captures, cadre. Le monde coquelicot arrondit ses contrôles en pilule (control-coquelicot) et le monde opaza à 8 px ; leurs plaques restent à angles vifs. Les seules formes rondes sont celles de la carte : point des villes, feux (anneau et lampe), rose des vents. Les repères de route sont des losanges de 12 px.
 
 Le filet est la forme maîtresse. Une plaque majeure (cartouche, bloc d'étude) est un double filet : bordure d'encre de 1 px et filet intérieur décalé de 4 px (filet fort dans le cartouche, filet léger dans le bloc d'étude). Une plaque compacte (plaque d'étude du hero) n'a qu'un filet d'encre. Les captures sont bordées d'un filet fort. Les listes, faits et métadonnées sont des tables filetées sans fond.
 
@@ -327,7 +330,7 @@ Le cadre gradué : quatre rails d'eau bordés d'encre ; sur chaque rail, des gra
 
 ### Buttons
 Le bouton est un feu : un aplat net dans l'accent du monde, sans lampe ni pastille.
-- **Shape:** angles vifs (0), pilule dans le monde coquelicot (999 px) ; hauteur minimale 2,75 rem.
+- **Shape:** angles vifs (0), pilule dans le monde coquelicot (999 px), 8 px dans le monde opaza ; hauteur minimale 2,75 rem.
 - **Primary:** fond feu, texte feu-ink, graisse 600, taille small, padding 0,7 rem × 1,15 rem, bordure 1 px de la même couleur. Une icône tracée optionnelle suit le libellé.
 - **Hover / Focus:** le fond se mêle de 18 % de l'encre du monde (feu-deep : plus sombre sur la carte et chez coquelicot, plus clair chez taquet) en 200 ms ; l'icône glisse de 2 à 3 px dans sa direction (flèche à droite, sortie en diagonale, téléchargement vers le bas). Focus : anneau feu de 2 px décalé de 3 px.
 - **Outline:** fond transparent, texte et bordure feu ; survol en halo de feu. Sert au CV et aux actions secondaires.

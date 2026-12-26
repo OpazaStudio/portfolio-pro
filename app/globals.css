@@ -105,6 +105,29 @@
   color-scheme: light;
 }
 
+[data-world="opaza"],
+:root:has(.world[data-world="opaza"]) {
+  --sea-0: #f6f8f6;
+  --sea-10: #eff3ef;
+  --sea-5: #e4f0e8;
+  --sea-2: #cfe0d5;
+  --land: #dbe0da;
+  --land-2: #c6d0c8;
+  --ink: #1b2620;
+  --ink-display: #235b41;
+  --ink-2: #4f5d55;
+  --rule: color-mix(in srgb, #235b41 20%, transparent);
+  --rule-strong: color-mix(in srgb, #235b41 55%, transparent);
+  --feu: #2e6a4e;
+  --feu-ink: #ffffff;
+  --feu-soft: color-mix(in srgb, #2e6a4e 9%, transparent);
+  --facet-2: #b4552d;
+  --facet-3: #a8761f;
+  --radius-control: 8px;
+  --grain: 0;
+  color-scheme: light;
+}
+
 html {
   background: var(--sea-0);
   color: var(--ink);
@@ -1062,7 +1085,7 @@ strong {
 
 @media (min-width: 48rem) {
   .hero__plates {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
     gap: 1rem;
   }
 }
@@ -1098,6 +1121,7 @@ strong {
   }
 
   .hero__plates {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     margin: 0;
     z-index: 2;
   }
@@ -1235,8 +1259,15 @@ strong {
   }
 }
 
+@media (min-width: 60rem) and (max-width: 79.99rem) {
+  .hero__plates .case-plate {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+}
+
 @media (min-width: 80rem) and (min-height: 52rem) {
-  .case-plate {
+  .next-case .case-plate {
     grid-template-columns: 11.5rem minmax(0, 1fr);
   }
 }
@@ -1432,7 +1463,7 @@ strong {
 }
 
 .facts--wide > div {
-  grid-template-columns: 5.5rem minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   padding-block: 0.75rem;
 }
 

@@ -307,12 +307,159 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
     ],
   },
+  {
+    slug: "opaza-crawler",
+    world: "opaza",
+    name: "Opaza Crawler",
+    kind: "Outil d'audit SEO, projet personnel",
+    tagline: "Un outil qui parcourt un site page par page, repère ce qui gêne son référencement et dit par quoi commencer. Les résultats restent sur l'ordinateur.",
+    place: "Projet personnel",
+    year: "2026",
+    status: "En développement",
+    client: "Projet personnel, sous la marque Opaza Studio. Pensé pour les agences et les consultants SEO",
+    role: "Conception du produit, choix techniques, développement assisté par IA, tests",
+    stack: ["Node.js 22", "SQLite", "JavaScript sans framework", "Server-Sent Events", "Playwright (en option)"],
+    deliverables: [
+      "Moteur d'exploration : file d'attente, débit adapté à chaque serveur, reprise après interruption",
+      "Analyse : liens cassés, titres en double, redirections en chaîne, pages orphelines, images trop lourdes",
+      "Interface locale : suivi en direct, tableau filtrable, détail par page, graphe des liens",
+      "Comparaison de deux versions d'un site, exports CSV et Excel, rapport d'audit HTML ou PDF",
+      "Ligne de commande, utilisable avant une mise en production",
+    ],
+    teaser:
+      "Il parcourt un site, repère ce qui gêne son référencement et classe les corrections. Tout reste sur la machine.",
+    summary:
+      "On colle une adresse. L'outil visite le site, relève les erreurs et affiche les cinq corrections à faire en premier.",
+    keyFigures: [
+      { value: "458", label: "tests automatisés" },
+      { value: "79", label: "types de problèmes reconnus" },
+      { value: "2", label: "dépendances obligatoires" },
+    ],
+    context: [
+      "Pour auditer un site, une agence peut s'appuyer sur un service en ligne, qui reçoit alors les adresses et les défauts du site de son client. Pour une préproduction protégée ou un projet confidentiel, c'est gênant. Les logiciels à installer règlent ce point, mais leurs écrans très denses demandent de l'habitude.",
+      "Le cahier des charges que je me suis fixé : ne rien envoyer à un tiers, rester lisible, et répondre à une question simple, « par quoi je commence ? ». Le premier commit date du 11 juillet 2026. Le moteur a été accéléré fin juillet, puis éprouvé sur les 200 000 adresses d'un site d'essai local.",
+    ],
+    decisions: [
+      {
+        title: "Un fichier par audit, sur la machine",
+        body: "Chaque audit est un fichier que l'on garde, copie ou supprime. Il n'y a ni compte à créer, ni serveur distant. Pendant un audit, l'outil ne contacte que le site visité et les ressources que ce site utilise.",
+        details: [
+          "Une base SQLite par crawl, en mode WAL, avec le module node:sqlite fourni par Node : 9 tables, aucun binaire natif à compiler.",
+          "Le serveur écoute sur 127.0.0.1. Comme une page ouverte dans le même navigateur peut tout de même l'atteindre, l'API exige un hôte local (contre le DNS rebinding) et refuse les écritures dont l'en-tête Origin vient d'un autre site.",
+          "Les licences sont des clés signées en ed25519, vérifiées hors ligne, sans serveur d'activation.",
+        ],
+      },
+      {
+        title: "Aller vite sans gêner le site visité",
+        body: "L'outil démarre doucement, accélère tant que le serveur répond bien, et divise sa vitesse par deux dès qu'il refuse une demande ou renvoie une erreur. Un site et son hébergeur d'images ont chacun leur propre rythme.",
+        details: [
+          "Débit par hôte sur le principe AIMD : départ à 5 requêtes par seconde, +1 toutes les 10 réussites, plafond à 20, division par deux sur une réponse 429, une 5xx ou une erreur réseau. Retry-After est respecté, avec une pause bornée à 60 s.",
+          "Sur le banc d'essai avec images hébergées ailleurs (201 adresses), la durée passe de 40,1 s à 19,1 s.",
+          "Face à un serveur qui bloque au-delà de 12 requêtes par seconde, un seul refus sur 101 adresses.",
+          "robots.txt est respecté par défaut. La directive Crawl-delay n'est pas encore lue.",
+        ],
+      },
+      {
+        title: "Mesurer avant d'optimiser",
+        body: "Le plan de départ visait la lecture du HTML. Le profilage a montré autre chose : un tiers du temps de calcul partait dans la détection des pages qui se ressemblent. C'est donc elle qui a été réécrite en premier.",
+        details: [
+          "SimHash pesait 32,1 % du CPU, l'analyseur HTML 5,4 %. Le calcul est passé de BigInt à des entiers de 32 bits, avec un test qui garantit des empreintes identiques à l'ancienne version.",
+          "Les écritures d'une page tiennent dans une seule transaction, au lieu d'environ 70 validations pour une page de 60 liens.",
+          "L'analyse des pages part dans des worker_threads, avec un repli dans le thread principal s'ils ne sont pas disponibles.",
+          "Sur le scénario le plus lourd en écritures, le débit passe de 110 à 333 adresses par seconde. C'est un banc d'essai local : sur un vrai site, c'est le réseau qui limite.",
+        ],
+      },
+      {
+        title: "Dire par quoi commencer",
+        body: "Un audit sort vite des milliers de lignes. L'écran de résultats s'ouvre sur cinq actions, les plus graves d'abord. Chacune explique le problème et la correction en français courant.",
+        details: [
+          "79 types de problèmes, chacun avec une gravité, une explication et une correction.",
+          "Tri par gravité, puis par quantité de travail. Un lien cassé dans le menu compte pour une correction, même s'il apparaît sur toutes les pages.",
+          "La gravité est écrite ou signalée par une forme, jamais par la seule couleur.",
+        ],
+      },
+      {
+        title: "Avouer ce qui n'a pas été vérifié",
+        body: "Un audit incomplet qui a l'air complet est pire qu'une erreur. Quand un serveur refuse des pages ou qu'un contrôle atteint sa limite, l'outil l'affiche à l'écran et l'écrit dans le rapport.",
+        details: [
+          "Une réponse 429 ou 503 est retentée une fois, en fin de file. Une 500 ne l'est pas : c'est un défaut du site, il doit apparaître dans l'audit.",
+          "Les adresses jamais récupérées sont comptées et signalées dans un bloc « Couverture partielle ».",
+          "Les analyses plafonnées, comme la comparaison des pages entre elles, déclarent leur plafond dès qu'il est dépassé.",
+        ],
+      },
+      {
+        title: "Repérer ce qu'une mise en ligne a cassé",
+        body: "L'outil compare deux audits, par exemple la préproduction et le site en ligne. Il liste les pages disparues, cassées ou modifiées, et peut bloquer un déploiement.",
+        details: [
+          "Les pages sont rapprochées par leur chemin, donc les noms de domaine peuvent différer.",
+          "L'option --fail-on-regression renvoie un code d'erreur si des pages ont disparu ou cassé, ou si le nombre d'erreurs graves augmente.",
+          "Pour une refonte qui change les adresses, un mode dédié déduit la règle de déplacement de chaque dossier et met en avant les exceptions.",
+        ],
+      },
+      {
+        title: "Peu de dépendances",
+        body: "L'outil s'appuie d'abord sur ce que Node sait déjà faire : base de données, serveur, tests. Moins de paquets, c'est moins de mises à jour à suivre et moins de code tiers à surveiller.",
+        details: [
+          "Deux dépendances obligatoires : cheerio pour lire le HTML et robots-parser. Playwright est optionnel, pour les sites qui s'affichent en JavaScript et pour l'export PDF.",
+          "L'interface n'utilise aucun framework et ne demande pas d'étape de build. La progression arrive en direct par Server-Sent Events.",
+          "Les tests utilisent node:test, et comprennent un crawl complet d'un site d'essai local.",
+        ],
+      },
+    ],
+    figures: [
+      { value: "458", label: "tests automatisés (node:test)" },
+      { value: "79", label: "types de problèmes reconnus, chacun avec sa correction" },
+      { value: "2", label: "dépendances obligatoires : cheerio et robots-parser" },
+      { value: "200\u00a0001", label: "adresses parcourues en 2 min 47 s sur un site d'essai local, avec un pic de 709 Mo de mémoire" },
+      { value: "59\u00a0s", label: "pour 1 000 adresses sur un site de démonstration en ligne, réglages par défaut" },
+    ],
+    figuresNote: "Comptés dans le code du projet et mesurés sur son banc d'essai.",
+    outcomes: [
+      "Un audit se lance en collant une adresse et s'ouvre sur les corrections à faire en premier.",
+      "Un crawl interrompu reprend là où il s'était arrêté.",
+      "Une mise en ligne qui casse des pages peut être bloquée automatiquement.",
+    ],
+    learned:
+      "Tester à la bonne échelle change tout. L'outil marchait sur mes audits, qui ne dépassaient pas 1 500 adresses. Sur un site d'essai de 200 000 adresses, il a planté pendant l'analyse, après tout le travail de collecte : une fonction recevait trop de valeurs d'un coup. La correction tenait en une boucle. Sans cet essai, c'est un utilisateur qui l'aurait découvert, au pire moment.",
+    cover: {
+      desktop: {
+        src: "/captures/opaza-resultats-desktop.webp",
+        alt: "Écran de résultats d'Opaza pour le site de démonstration books.toscrape.com : score de santé de 61 sur 100, bande « Par où commencer » avec cinq actions, puis tableau des pages avec leur statut et leur titre.",
+        width: 1440,
+        height: 900,
+      },
+    },
+    gallery: [
+      {
+        src: "/captures/opaza-probleme-desktop.webp",
+        alt: "Problème « Titre dupliqué » ouvert dans Opaza : explication, ligne « À faire » avec la correction, puis liste des 31 pages concernées.",
+        width: 1440,
+        height: 900,
+        caption: "Chaque problème est expliqué, avec la correction à faire.",
+      },
+      {
+        src: "/captures/opaza-crawl-desktop.webp",
+        alt: "Écran « Crawl en cours » : 301 adresses visitées, 695 en file, aucune erreur, 24 secondes écoulées, 12,5 adresses par seconde, et la liste des dernières pages visitées.",
+        width: 1440,
+        height: 900,
+        caption: "Le suivi en direct : pages visitées, file d'attente et débit.",
+      },
+      {
+        src: "/captures/opaza-graphe-desktop.webp",
+        alt: "Graphe des 250 pages les plus liées du site : une page centrale est survolée et ses liens vers les autres pages sont mis en évidence.",
+        width: 1440,
+        height: 900,
+        caption: "Les liens entre les pages. Au survol, les voisines d'une page s'allument.",
+      },
+    ],
+  },
 ];
 
 export function getCaseStudy(slug: string) {
   return CASE_STUDIES.find((c) => c.slug === slug);
 }
 
-export function otherCaseStudy(slug: string) {
-  return CASE_STUDIES.find((c) => c.slug !== slug) ?? CASE_STUDIES[0];
+export function nextCaseStudy(slug: string) {
+  const i = CASE_STUDIES.findIndex((c) => c.slug === slug);
+  return CASE_STUDIES[(i + 1) % CASE_STUDIES.length];
 }

@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { Shell, type NavLink } from "@/components/ui/Shell";
 import { Feu } from "@/components/ui/Feu";
 import { CasePlate } from "@/components/ui/CasePlate";
-import { CASE_STUDIES, getCaseStudy, otherCaseStudy } from "@/lib/content/case-studies";
+import { CASE_STUDIES, getCaseStudy, nextCaseStudy } from "@/lib/content/case-studies";
 import { PROFILE } from "@/lib/content/profile";
 import { SITE, mailto } from "@/lib/site";
 import { fr } from "@/lib/typo";
@@ -54,7 +54,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
   const { slug } = await params;
   const cs = getCaseStudy(slug);
   if (!cs) notFound();
-  const other = otherCaseStudy(cs.slug);
+  const next = nextCaseStudy(cs.slug);
   const nav: NavLink[] = [
     { href: "/", label: "Accueil", types: ["nav-back"] },
     ...CASE_STUDIES.map((c) => ({ href: `/etudes-de-cas/${c.slug}`, label: c.name, wide: true, current: c.slug === cs.slug, types: ["nav-forward"] })),
@@ -186,7 +186,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
               <h2 id="chiffres" className="h2 waypoint-heading">
                 En chiffres
               </h2>
-              <p className="small">Comptés dans le code du projet.</p>
+              <p className="small">{fr(cs.figuresNote ?? "Comptés dans le code du projet.")}</p>
             </div>
             <dl className="facts facts--wide">
               {cs.figures.map((f) => (
@@ -250,7 +250,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
               <h2 id="suite" className="h3 waypoint-heading">
                 Étude de cas suivante
               </h2>
-              <CasePlate cs={other} sizes="(min-width: 64rem) 184px, 128px" />
+              <CasePlate cs={next} sizes="(min-width: 64rem) 184px, 128px" />
             </div>
             <div className="next-case__cta">
               <h2 className="h3">Un poste ou un projet à me confier&#8239;?</h2>

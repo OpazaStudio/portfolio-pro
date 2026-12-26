@@ -1,4 +1,4 @@
-export type World = "chart" | "taquet" | "coquelicot";
+export type World = "chart" | "taquet" | "coquelicot" | "opaza";
 
 export type Figure = { value: string; label: string };
 
@@ -14,8 +14,8 @@ export type CaseStudy = {
   kind: string;
   tagline: string;
   place: string;
-  town: string;
-  lonLat: [number, number];
+  town?: string;
+  lonLat?: [number, number];
   year: string;
   status: string;
   liveUrl?: string;
@@ -29,9 +29,10 @@ export type CaseStudy = {
   context: string[];
   decisions: Decision[];
   figures: Figure[];
+  figuresNote?: string;
   outcomes: string[];
   learned: string;
-  cover: { desktop: Capture; mobile: Capture };
+  cover: { desktop: Capture; mobile?: Capture };
   gallery: Capture[];
 };
 

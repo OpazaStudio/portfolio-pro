@@ -9,10 +9,10 @@ export function CaseStudies() {
       <div className="container">
         <div className="section__head">
           <h2 id="etudes-de-cas" className="h2 waypoint-heading">
-            Deux études de cas
+            Trois études de cas
           </h2>
           <p className="lead">
-            {fr("Le site d'une patinoire roller et la boutique en ligne d'une fleuriste, réalisés en freelance. Pour chacun : le besoin, les décisions techniques et le résultat.")}
+            {fr("Le site d'une patinoire roller et la boutique en ligne d'une fleuriste, réalisés en freelance, puis un outil d'audit SEO, projet personnel. Pour chacun : le besoin, les décisions techniques et le résultat.")}
           </p>
         </div>
         <div className="studies">
