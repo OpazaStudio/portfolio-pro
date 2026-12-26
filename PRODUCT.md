@@ -41,7 +41,7 @@ Un développeur qui livre des mondes complets pour de vrais clients, pas des dé
 - Troisième étude de cas, ajoutée le 26 décembre 2026 :
   - **Opaza Crawler** (outil d'audit SEO local, projet personnel) : Node.js 22, SQLite, interface sans framework. Pas de client, pas de lieu sur la carte, pas de lien en ligne ; statut « En développement ». Chiffres à recompter dans le dépôt à chaque mise à jour. Dépôt : `/Users/ethanhuot/Desktop/opaza-crawler`.
 - Terminologie : « étude de cas » plutôt que « projet » ; « CDI » et « freelance » nommés tels quels ; « La Rochelle » présent.
-- Non décidé (à Ethan) : le domaine final ; l'ajout d'une version anglaise ; le statut exact au 3Codes (le CV dit « actuellement », le brief cherche un CDI). Les deux études de cas renvoient vers leur site en ligne.
+- Non décidé (à Ethan) : le domaine final ; l'ajout d'une version anglaise. Les deux études de cas renvoient vers leur site en ligne. Tranché par le CV du 12 décembre 2026 : 3Codes d'avril 2023 à septembre 2026, freelance depuis mars 2026, vacation SEO à l'IUT de La Rochelle en novembre et décembre 2026.
 - Français seulement au lancement.
 
 ## Brand Commitments

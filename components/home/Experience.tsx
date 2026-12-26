@@ -2,7 +2,7 @@ import { PROFILE } from "@/lib/content/profile";
 import { fr } from "@/lib/typo";
 
 export function Experience() {
-  const job = PROFILE.experience[0];
+  const job = PROFILE.experience.find((x) => x.org === "3Codes") ?? PROFILE.experience[0];
   return (
     <section className="section" aria-labelledby="experience">
       <div className="container xp">

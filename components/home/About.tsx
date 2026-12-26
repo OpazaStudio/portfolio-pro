@@ -46,23 +46,25 @@ export function About() {
                         {fr(x.body)}
                       </p>
                     ) : null}
-                    <p className="timeline__refs">
-                      {x.refs.map((r, i) => {
-                        const cs = studyFor(r.name);
-                        return (
-                          <span key={r.name}>
-                            {i > 0 ? ", " : null}
-                            {cs ? (
-                              <Link className="link" href={`/etudes-de-cas/${cs.slug}`} transitionTypes={["nav-forward"]}>
-                                {r.name}
-                              </Link>
-                            ) : (
-                              r.name
-                            )}
-                          </span>
-                        );
-                      })}
-                    </p>
+                    {x.refs.length > 0 ? (
+                      <p className="timeline__refs">
+                        {x.refs.map((r, i) => {
+                          const cs = studyFor(r.name);
+                          return (
+                            <span key={r.name}>
+                              {i > 0 ? ", " : null}
+                              {cs ? (
+                                <Link className="link" href={`/etudes-de-cas/${cs.slug}`} transitionTypes={["nav-forward"]}>
+                                  {r.name}
+                                </Link>
+                              ) : (
+                                r.name
+                              )}
+                            </span>
+                          );
+                        })}
+                      </p>
+                    ) : null}
                   </div>
                 </li>
               ))}
